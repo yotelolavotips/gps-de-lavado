@@ -326,15 +326,15 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" type="image/svg+xml" href="./icons/favicon.svg">
-<link rel="apple-touch-icon" href="./icons/apple-touch-icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 </head>
 <body>
 <main class="app">
 <!-- BIENVENIDA: identidad visual aprobada de WashGuide -->
 <section class="screen active" id="bienvenida">
   <div class="welcome-screen">
-    <img class="welcome-logo" src="./washguide-logo.svg" alt="WashGuide — GPS de lavado" fetchpriority="high" />
+    <img class="welcome-logo" src="./washguide-logo.webp" alt="WashGuide — GPS de lavado" fetchpriority="high" />
     <button class="welcome-enter" onclick="mostrar('inicio')">INGRESAR A WASHGUIDE</button>
   </div>
 </section>
@@ -997,7 +997,8 @@
 </section>
 <!-- ESCÁNER -->
 <section class="screen" id="escaner">
-<header><h2>📸 ESCÁNER GPS</h2>
+<header>
+<h2>📸 ESCÁNER GPS</h2>
 </header>
 <div class="menu">
 <button onclick="mostrar('ropa')">

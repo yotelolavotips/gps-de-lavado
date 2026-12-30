@@ -1,17 +1,18 @@
-/* WashGuide PWA — app shell para GitHub Pages en subruta. Reintento de publicación tras recuperación de Actions. */
+/* WashGuide PWA — publicación manual en GitHub Pages. */
 const CACHE_PREFIX = "washguide-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v4";
+const CACHE_NAME = CACHE_PREFIX + "v5";
 const BASE_URL = self.registration.scope;
 const INDEX_URL = new URL("index.html", BASE_URL).href;
 const APP_SHELL = [
   BASE_URL,
   INDEX_URL,
-  new URL("washguide-logo.svg", BASE_URL).href,
+  new URL("washguide-logo.webp", BASE_URL).href,
   new URL("manifest.webmanifest", BASE_URL).href,
-  new URL("icons/icon.svg", BASE_URL).href,
-  new URL("icons/icon-maskable.svg", BASE_URL).href,
-  new URL("icons/favicon.svg", BASE_URL).href,
-  new URL("icons/apple-touch-icon.svg", BASE_URL).href
+  new URL("icons/icon-192.png", BASE_URL).href,
+  new URL("icons/icon-512.png", BASE_URL).href,
+  new URL("icons/icon-maskable-512.png", BASE_URL).href,
+  new URL("icons/apple-touch-icon.png", BASE_URL).href,
+  new URL("icons/favicon-32.png", BASE_URL).href
 ];
 
 self.addEventListener("install", event => {
