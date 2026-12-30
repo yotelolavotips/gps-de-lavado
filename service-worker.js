@@ -1,6 +1,6 @@
-/* WashGuide PWA — app shell para GitHub Pages en subruta. */
+/* WashGuide PWA — app shell para GitHub Pages en subruta. Reintento de publicación tras recuperación de Actions. */
 const CACHE_PREFIX = "washguide-shell-";
-const CACHE_NAME = CACHE_PREFIX + "v3";
+const CACHE_NAME = CACHE_PREFIX + "v4";
 const BASE_URL = self.registration.scope;
 const INDEX_URL = new URL("index.html", BASE_URL).href;
 const APP_SHELL = [
